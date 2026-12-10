@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <!-- 保留现有 C# 语法（file-scoped namespace / using var / 模式匹配 / nullable 注解） -->
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>PrimaryPaste</RootNamespace>
+    <AssemblyName>PrimaryPaste</AssemblyName>
+    <ApplicationIcon>res\mouse.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 只装 .NET SDK 的机器也能编译 net48，无需安装 Visual Studio / Developer Pack -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- net48 的 UIA 由这些程序集提供，替代 net10 的 WPF FrameworkReference -->
+    <Reference Include="UIAutomationClient" />
+    <Reference Include="UIAutomationTypes" />
+    <!-- System.Windows.Point 定义在 WindowsBase 中 -->
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="res\mouse.ico" />
+    <EmbeddedResource Include="res\menu_*.png" Exclude="res\menu_preview.png" />
+  </ItemGroup>
+
+</Project>
