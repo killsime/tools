@@ -1,0 +1,61 @@
+# ============================================================
+# 编译产物（bin / obj 及各配置目录）
+# ============================================================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Bb]uild/
+[Tt]est[Rr]esult*/
+[Ll]og/
+[Pp]ublish/
+[Pp]ublishProfiles/[Oo]utput/
+_*.tmp/
+_*/
+
+# ============================================================
+# .NET Framework / Visual Studio 生成物
+# ============================================================
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+*.cache
+*.tlog
+*.log
+*.aps
+*.ncb
+*.opendb
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VisualState.xml
+
+# Visual Studio 缓存 / 用户设置
+.vs/
+.vscode/
+*.DotSettings.user
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ============================================================
+# 系统 / 编辑器杂项
+# ============================================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+*.swp
+*~
